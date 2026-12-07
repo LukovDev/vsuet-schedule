@@ -5,7 +5,7 @@
     Если сеть не ответила за TIMEOUT мс (слабый интернет) - сразу показываем копию.
 */
 
-const CACHE = 'rasp-v2';
+const CACHE = 'rasp-v3';
 const FILES = ['./', './index.html', './schedule.js'];
 const OPTIONAL = ['./favicon.ico'];  // Если файла нет - не страшно.
 const TIMEOUT = 3000;
